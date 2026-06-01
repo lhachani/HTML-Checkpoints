@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+  </head>
+  <body>
+    <!-- Header and Navigation -->
+    <header>
+      <h1 id="top">Portfolio</h1>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      
+    </header>
+
+    <!-- Home Section -->
+      <main>
+        <section id="home">
+          <h2>Welcome</h2>
+          <p>Welcome to my portfolio website</p>
+
+          <!-- Video -->
+          <video width="500" controls>
+            <source src="media/intro.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+
+          <!-- Audio -->
+          <audio controls>
+            <source src="media/music.mp3" type="audio/mpeg" />
+            Your browser does not support the audio element.
+          </audio>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+          <h2>About Me</h2>
+          <p>I am a web development enthusiast interested in creating modern and responsive websites.</p>
+
+          <h3>Skills</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+          </ul>
+        </section>
+
+        <!-- Work Section-->
+        <section id="work">
+          <h2>My Work</h2>
+          <ol>
+            <li>Portfolio Website</li>
+            <li>Student Management System</li>
+          </ol>
+        </section>
+
+        <!-- Resume Section-->
+        <section id="resume">
+          <h2>Resume</h2>
+
+          <table border="1">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Education / Experience</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2022</td>
+                <td>Graduated</td>
+              </tr>
+              <tr>
+                <td>2023</td>
+                <td>Started Web development</td>
+              </tr>
+              <tr>
+                <td>2024</td>
+                <tr>Worked Front-end projects</tr>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Contact Section -->
+         <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+                </div>
+
+                <br>
+
+                <button type="submit">Send</button>
+            </form>
+         </section>
+      </main>
+
+      <!-- Footer -->
+       <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved</p>
+
+        <!-- Local Links -->
+         <a href="#top">Back to top</a>
+       </footer>
+  </body>
+</html>
